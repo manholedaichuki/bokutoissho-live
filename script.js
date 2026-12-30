@@ -96,7 +96,12 @@ function openModal(date, dayEvents) {
   const weekday = ["日", "月", "火", "水", "木", "金", "土"][d.getDay()];
   document.getElementById("modal-date").textContent = `${d.getFullYear()}年${d.getMonth() + 1}月${d.getDate()}日（${weekday}）`;
   document.getElementById("modal-events").innerHTML = dayEvents.map(e => {
-    const details = [e.time, e.venue, e.price].filter(Boolean).map(v => `<p>${escapeHTML(v)}</p>`).join("");
+    const details = [
+  e.openingTime ? `開場時間：${e.openingTime}` : "",
+  e.startTime ? `開演時間：${e.startTime}` : "",
+  e.venue,
+  e.price
+].filter(Boolean).map(v => `<p>${escapeHTML(v)}</p>`).join("");
     const link = e.url ? `<a class="detail-link" href="${escapeHTML(e.url)}" target="_blank" rel="noopener noreferrer">詳細・チケット予約</a>` : `<span class="no-link">予約リンクはありません</span>`;
     return `<article class="event-detail"><h3>${escapeHTML(e.title)}</h3>${details}${link}</article>`;
   }).join("");
