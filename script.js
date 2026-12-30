@@ -3,7 +3,7 @@
  * SHEET_CSV_URL に公開したシートのCSV URLを設定してください。
  * URLが空欄の場合は、下のサンプルデータを表示します。
  */
-const SHEET_CSV_URL = "";
+const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ3R_Wd0Y1h9oIUlKOuQaWWl16TeA1r13q7xQJq3bGKMzI84SROjKVv1QdKowt8kgOuxmLk3qZPTdiI/pub?output=csv";
 
 const SAMPLE_EVENTS = [
   { date: "2027-01-12", title: "キャンテスト vol.251", time: "開場 18:30 / 開演 19:00", venue: "新宿", price: "料金：主催者情報をご確認ください", url: "" },
