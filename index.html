@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="お笑いコンビ「僕といっしょ」のライブ出演情報">
+  <title>僕といっしょ｜LIVE SCHEDULE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="僕といっしょ トップ">
+      <span class="brand-mark">僕</span><span>僕といっしょ</span>
+    </a>
+    <span class="header-label">OFFICIAL LIVE SCHEDULE</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">LIVE INFORMATION</p>
+      <h1>僕といっしょ<span>の出演スケジュール</span></h1>
+      <p class="hero-copy">出演予定の日付を選択すると、ライブの詳細を確認できます。</p>
+    </section>
+
+    <section class="calendar-section">
+      <div class="calendar-wrap">
+        <div class="calendar-top">
+          <div>
+            <p class="eyebrow">SCHEDULE</p>
+            <h2>ライブカレンダー</h2>
+          </div>
+          <div class="month-control">
+            <button id="prev-month" class="month-button" aria-label="前の月">‹</button>
+            <strong id="month-label" aria-live="polite"></strong>
+            <button id="next-month" class="month-button" aria-label="次の月">›</button>
+          </div>
+        </div>
+        <div class="calendar-legend"><span class="legend-dot"></span> 出演予定あり</div>
+        <div class="calendar-grid" id="calendar" aria-label="ライブ出演カレンダー"></div>
+        <p id="status" class="status" role="status">ライブ情報を読み込んでいます。</p>
+        <p id="updated" class="updated"></p>
+      </div>
+    </section>
+
+    <section class="notice">
+      <h2>ご来場について</h2>
+      <p>出演時間・チケットの予約方法などは、各ライブの詳細または主催者の案内をご確認ください。</p>
+    </section>
+  </main>
+
+  <div id="event-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-date">
+      <button class="modal-close" aria-label="閉じる" data-close-modal>×</button>
+      <p class="eyebrow">LIVE DETAILS</p>
+      <h2 id="modal-date" class="modal-date"></h2>
+      <div id="modal-events" class="modal-events"></div>
+    </section>
+  </div>
+
+  <footer>
+    <p class="footer-brand">僕といっしょ</p>
+    <p>© <span id="year"></span> 僕といっしょ</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
