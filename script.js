@@ -42,7 +42,7 @@ function normalizeEvent(item) {
     startTime: item.starttime || item.開演時間 || "",
     venue: item.venue || item.会場 || "",
     price: item.price || item.料金 || "",
-    url: item.url || item.予約url || item.予約URL || ""
+    url: (item.url || item.予約url || item.予約URL || "").trim()
   };
 }
 function escapeHTML(value) {
