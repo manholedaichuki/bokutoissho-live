@@ -38,7 +38,8 @@ function normalizeEvent(item) {
   return {
     date: item.date || item.日付 || "",
     title: item.title || item.ライブ名 || "",
-    time: item.time || item.時間 || "",
+    openingTime: item.openingtime || item.開場時間 || "",
+    startTime: item.starttime || item.開演時間 || "",
     venue: item.venue || item.会場 || "",
     price: item.price || item.料金 || "",
     url: item.url || item.予約url || item.予約URL || ""
